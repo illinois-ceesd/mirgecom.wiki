@@ -1,0 +1,49 @@
+Suppose we want to implement two features, `feature1` and `feature2`, with `feature2` depending on `feature1`.
+
+## Create branches
+
+```bash
+$ git checkout master
+$ git checkout -b feature1 # Create feature1 branch off the master branch
+# [...]
+# implement and commit feature1
+
+$ git checkout feature1
+$ git checkout -b feature2 # Create feature2 branch off the feature1 branch
+# [...]
+# implement and commit feature2
+```
+
+## Create Pull Requests
+
+### 1. Push changes
+```bash
+$ git checkout feature1
+$ git push
+$ git checkout feature2
+$ git push
+```
+
+### 2. Open Pull Requests
+
+#### 2a. Feature1
+
+The Feature1 Pull Request should have `master` as the base branch.
+
+<img src="https://user-images.githubusercontent.com/1772435/85891399-9fba3b80-b7b4-11ea-9124-1033550e9704.png" width="300"/>
+
+#### 2b. Feature2
+
+The Feature2 Pull Request should have `feature1` as the base branch.
+
+<img src="https://user-images.githubusercontent.com/1772435/85891802-66360000-b7b5-11ea-9306-1af7719fa316.png" width="300"/>
+
+### 3. Merge Pull Requests
+
+In general, Pull Requests should be merged separately, i.e., do not combine feature1 and feature2:
+
+1. Merge the feature1 Pull Request as usual.
+2. Change the base branch of the feature2 Pull Request to `master` by clicking on the 'Edit' button on the top left and changing the base branch.
+<img src="https://user-images.githubusercontent.com/1772435/85892344-65519e00-b7b6-11ea-9574-3abb887219d8.png" width="300"/>
+
+ℹ️ Note that GitHub will do this automatically if you delete the `feature1` branch after merging.
