@@ -14,7 +14,7 @@ $ git checkout -b feature2 # Create feature2 branch off the feature1 branch
 # implement and commit feature2
 ```
 
-## Create Pull Requests
+## Working with Pull Requests
 
 ### 1. Push changes
 ```bash
