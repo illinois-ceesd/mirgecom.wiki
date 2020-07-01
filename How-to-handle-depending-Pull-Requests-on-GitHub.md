@@ -67,7 +67,8 @@ $ git merge featureA
 $ git push
 ```
 
-Annotate the Pull Request for `feature2` as follows, assuming that `featureA` is an open Pull Request #1234:
+As `featureA` is now contained in two separate PRs (as a standalone PR and as part of the `feature2` PR), care must be taken to not merge `featureA` as part of `feature2`.
+Therefore, annotate the Pull Request for `feature2` as follows, assuming that PR #1234 is the standalone PR for `featureA`:
 > Depends on PR #1234. Do not merge before #1234 has been merged.
 
 After `feature1` and `featureA` have been merged, change the base branch of the `feature2` PR as before, and merge it.
