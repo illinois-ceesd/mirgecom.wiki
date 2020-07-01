@@ -28,13 +28,13 @@ $ git push
 
 ### 2. Open Pull Requests
 
-#### 2a. Feature1
+#### Feature1
 
 The `feature1` PR should have `master` as the base branch.
 
 <img src="https://user-images.githubusercontent.com/1772435/85891399-9fba3b80-b7b4-11ea-9124-1033550e9704.png" width="300"/>
 
-#### 2b. Feature2
+#### Feature2
 
 The `feature2` PR should have `feature1` as the base branch.
 
