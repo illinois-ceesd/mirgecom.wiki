@@ -1,3 +1,5 @@
+# Simple example
+
 Suppose we want to implement two features, `feature1` and `feature2`, with `feature2` depending on `feature1`.
 
 ## Create branches
@@ -49,3 +51,23 @@ In general, Pull Requests should be merged separately, i.e., do not combine `fea
 ℹ️ Note that GitHub will change the base branch automatically if you delete the `feature1` branch after merging it.
 
 3. Now `feature2` can be merged.
+
+# More complex example
+
+Suppose we have the same example as above (two features, `feature1` and `feature2`, with `feature2` depending on `feature1`), but *also* a dependence of `feature2` on `featureA` (which does not depend on anything). In this case, the handling is a bit more complex.
+
+```bash
+# Create feature1, feature2 branches as above
+# [...]
+$ git checkout feature2
+$ git merge featureA
+# implement and commit feature2
+
+# Create Pull Request:
+$ git push
+```
+
+Annotate the Pull Request for `feature2` as follows, assuming that `featureA` is an open Pull Request #1234:
+> Depends on PR #1234. Do not merge before #1234 has been merged.
+
+After `feature1` and `featureA` have been merged, change the base branch of the `feature2` PR as before, and merge it.
