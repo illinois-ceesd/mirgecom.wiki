@@ -46,6 +46,7 @@ In general, PRs should be merged separately, i.e., do not combine `feature1` and
 
 1. Merge the `feature1` PR as usual.
 2. Change the base branch of the `feature2` PR to `master` by clicking on the 'Edit' button on the top left and changing the base branch.
+
    <img src="https://user-images.githubusercontent.com/1772435/85892344-65519e00-b7b6-11ea-9574-3abb887219d8.png" width="300"/>
 
    ℹ️ Note that GitHub will change the base branch automatically if you delete the `feature1` branch after merging it.
