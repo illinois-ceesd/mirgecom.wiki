@@ -52,6 +52,8 @@ In general, PRs should be merged separately, i.e., do not combine `feature1` and
 
 3. Now `feature2` can be merged.
 
+If there is a chain of branches depending on each other, these can be handled in a similar way.
+
 # More complex example
 
 Suppose we have the same example as above (two features, `feature1` and `feature2`, with `feature2` depending on `feature1`), but *also* a dependence of `feature2` on `featureA` (which does not depend on anything). In this case, the handling is a bit more complex.
