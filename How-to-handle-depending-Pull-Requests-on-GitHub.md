@@ -75,3 +75,7 @@ Therefore, annotate the PR for `feature2` as follows, assuming that PR #1234 is 
 > Depends on PR #1234. Do not merge before #1234 has been merged.
 
 After `feature1` and `featureA` have been merged, change the base branch of the `feature2` PR as before, and merge it.
+
+# Dependencies across repositories
+
+⚠️  TODO
