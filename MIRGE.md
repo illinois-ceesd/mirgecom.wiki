@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/illinois-ceesd/mirgecom/assets/1615863/f0289d41-3c75-4f1a-b86b-2c5636983df8" height="200px"/>
+</p>
+
 MIRGE stands for **M**ath + **I**ntermediate **R**epresentation + Code **G**eneration + **E**xecution. It is how MIRGE-Com separates numerical and modeling concerns from the necessary technology to target modern, massively parallel processors such as GPUs.
 
 Collectively, MIRGE consists of the following technologies:
