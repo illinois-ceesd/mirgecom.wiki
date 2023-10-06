@@ -1,6 +1,6 @@
 | Package       | Python             | Native             | Non-sampling | Efficient storage  | Remarks  | 
 |---------------|--------------------|--------------------|--------------|--------------------|----------|
-| Austin        | :white_check_mark: | :white_check_mark: | ❌           | ❌                 | |
+| Austin        | :white_check_mark: | :white_check_mark: | ❌           |                   | |
 | cProfile      | :white_check_mark: | ❌                 | :white_check_mark:             | :white_check_mark: || 
 | Functiontrace |                    |                    | ❌           |                    | Not able to run mirgecom | 
 | Perf          | ❌                 | :white_check_mark: | ❌           |                    | |
