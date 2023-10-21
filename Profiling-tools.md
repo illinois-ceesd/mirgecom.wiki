@@ -7,3 +7,6 @@
 | Py-Spy        | :white_check_mark: | :white_check_mark: | ❌           |                    | |
 | Pyinstrument  | :white_check_mark: | ❌                 | ❌           | ❌                 | | 
 | Vmprof        | :white_check_mark: | :white_check_mark: | ❌           |                    | Python <=3.10 |
+
+
+- MPI support
